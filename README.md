@@ -99,6 +99,7 @@ Use code **PFK** for exclusive discounts on most firms.
 - [Babypips](https://babypips.com) - Complete forex education from beginner to advanced.
 - [Investopedia](https://investopedia.com) - Financial dictionary and tutorials.
 - [CME Group Education](https://cmegroup.com/education.html) - Free futures trading courses from CME.
+- [Trading Scam Red Flags](https://github.com/spectarfx/trading-scam-red-flags) - Free checklist of scams aimed at prop-firm and forex traders, with what to do if you already paid.
 
 ### Price Action
 - "Trading Price Action Trends" by Al Brooks - Comprehensive price action methodology.
